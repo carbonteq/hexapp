@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@carbonteq/fp':
-        specifier: ^0.7.0
-        version: 0.7.0
+        specifier: ^0.11.1
+        version: 0.11.1
       zod:
         specifier: ^3.24.4
         version: 3.24.4
@@ -132,9 +132,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@carbonteq/fp@0.7.0':
-    resolution: {integrity: sha512-s/2UsyXNgxh22fvYAbcJbvHodNSW2yQ6ItlEfPW3xdPX9S5bPItyWOk7g+Jx58/z27jTGVG6wtrT3rDi0gVyYg==}
-    engines: {node: '>=18.0.0', npm: '>=8.0.0', yarn: '>=1.22.0'}
+  '@carbonteq/fp@0.11.1':
+    resolution: {integrity: sha512-W2Z1jUle5Mz+VdEwnJnp3dGldwpAR2JOp5opqH8EVA3FfTk/RIkVTEaZXlP+kZtNvlA6k9QmCln9QOeGoTWSMQ==}
+    engines: {node: '>=22.0.0'}
 
   '@changesets/apply-release-plan@7.0.12':
     resolution: {integrity: sha512-EaET7As5CeuhTzvXTQCRZeBUcisoYPDDcXvgTE/2jmmypKp0RC7LxKj/yzqeh/1qFTZI7oDGFcL1PHRuQuketQ==}
@@ -1251,7 +1251,7 @@ snapshots:
   '@biomejs/cli-win32-x64@1.9.4':
     optional: true
 
-  '@carbonteq/fp@0.7.0': {}
+  '@carbonteq/fp@0.11.1': {}
 
   '@changesets/apply-release-plan@7.0.12':
     dependencies:

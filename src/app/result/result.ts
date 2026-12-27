@@ -43,7 +43,11 @@ export class AppResult<T> {
   }
 
   and<U>(other: AppResult<U>): AppResult<readonly [T, U]> {
-    return new AppResult(this.inner_result.and(other.inner_result));
+    return new AppResult(
+      this.inner_result.flatMap((a) =>
+        other.inner_result.map((b): readonly [T, U] => [a, b]),
+      ),
+    );
   }
 
   tap(f: (val: T) => void): AppResult<T> {
@@ -53,7 +57,9 @@ export class AppResult<T> {
   }
 
   async tapAsync(f: (val: T) => Promise<void>): Promise<AppResult<T>> {
-    await this.inner_result.tapAsync(f);
+    if (this.inner_result.isOk()) {
+      await f(this.inner_result.unwrap());
+    }
 
     return this;
   }
