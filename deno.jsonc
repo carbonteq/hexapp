@@ -8,6 +8,6 @@
   "imports": {
     "@/": "./src/",
     "@carbonteq/hexapp/": "./dist/",
-    "@carbonteq/fp": "npm:@carbonteq/fp@0.7.0"
+    "@carbonteq/fp": "npm:@carbonteq/fp@0.11.1"
   }
 }
